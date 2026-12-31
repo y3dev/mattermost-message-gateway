@@ -2,7 +2,7 @@
 
 **English** · [Português](README.pt-BR.md)
 
-[![skills.sh](https://skills.sh/b/yvesmariano/mattermost-message-gateway)](https://skills.sh/yvesmariano/mattermost-message-gateway)
+[![skills.sh](https://skills.sh/b/y3dev/mattermost-message-gateway)](https://skills.sh/y3dev/mattermost-message-gateway)
 
 A small gateway that listens to Mattermost over WebSocket, picks the messages you care about, and delivers each one as JSON to an HTTP webhook. Whatever sits behind that webhook decides what to do: call an LLM, query an internal system, open a ticket. The gateway knows nothing about any of that.
 
@@ -106,10 +106,10 @@ There are 33 variables in total. All of them, with recipes for common setups, ar
 
 ## Agent skills
 
-[`skills/`](skills/README.md) holds three skills for AI coding agents such as Claude Code: one to set up and troubleshoot the gateway, one to post and read messages through its HTTP API, and one to write the receiver behind the webhook. Install them with the [skills.sh](https://skills.sh/yvesmariano/mattermost-message-gateway) CLI:
+[`skills/`](skills/README.md) holds three skills for AI coding agents such as Claude Code: one to set up and troubleshoot the gateway, one to post and read messages through its HTTP API, and one to write the receiver behind the webhook. Install them with the [skills.sh](https://skills.sh/y3dev/mattermost-message-gateway) CLI:
 
 ```bash
-npx skills add yvesmariano/mattermost-message-gateway
+npx skills add y3dev/mattermost-message-gateway
 ```
 
 ## License

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Português**
 
-[![skills.sh](https://skills.sh/b/yvesmariano/mattermost-message-gateway)](https://skills.sh/yvesmariano/mattermost-message-gateway)
+[![skills.sh](https://skills.sh/b/y3dev/mattermost-message-gateway)](https://skills.sh/y3dev/mattermost-message-gateway)
 
 > A documentação completa, em inglês, está na pasta [`docs/`](docs/README.md).
 
@@ -319,12 +319,12 @@ A pasta [`skills/`](skills/README.md) traz três skills para agentes como o Clau
 | `mattermost-gateway-api` | Publicar, responder, editar, ler threads, baixar anexos e reagir pela API HTTP, com um cliente de linha de comando. |
 | `mattermost-gateway-receiver` | Escrever o serviço atrás do `WEBHOOK_URL`: assinatura, payload, resposta síncrona ou assíncrona, deduplicação. Inclui um modelo de receptor sem dependências. |
 
-Para instalar com o CLI do [skills.sh](https://skills.sh/yvesmariano/mattermost-message-gateway):
+Para instalar com o CLI do [skills.sh](https://skills.sh/y3dev/mattermost-message-gateway):
 
 ```bash
-npx skills add yvesmariano/mattermost-message-gateway                                   # escolhe as skills e o agente
-npx skills add yvesmariano/mattermost-message-gateway --skill mattermost-gateway-api   # só uma
-npx skills add yvesmariano/mattermost-message-gateway -g                               # para o seu usuário, em todos os projetos
+npx skills add y3dev/mattermost-message-gateway                                   # escolhe as skills e o agente
+npx skills add y3dev/mattermost-message-gateway --skill mattermost-gateway-api   # só uma
+npx skills add y3dev/mattermost-message-gateway -g                               # para o seu usuário, em todos os projetos
 ```
 
 Também dá para copiar ou criar um link da pasta da skill em `.claude/skills/` (no projeto) ou `~/.claude/skills/` (para o seu usuário).
